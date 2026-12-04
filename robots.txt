@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sesciencia2022.github.io/SEScIencia/sitemap.xml
