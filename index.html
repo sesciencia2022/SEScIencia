@@ -191,6 +191,39 @@ footer{background:var(--dark);color:rgba(255,255,255,.6);padding:2.5rem 5%;font-
   .edicoes-grid{grid-template-columns:1fr}
   .hero-stats{grid-template-columns:1fr}
 }
+
+/* ===== CARROSSEL ===== */
+.novidades{background:var(--white);padding:2.5rem 5% 1rem}
+.car{max-width:1100px;margin:0 auto;position:relative;border-radius:16px;overflow:hidden;background:#1A1A2E;box-shadow:0 8px 30px rgba(26,26,46,.18)}
+.car-track{display:flex;transition:transform .6s ease}
+.car-slide{min-width:100%;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);min-height:440px}
+.car-media{background:#12121f;display:flex;align-items:center;justify-content:center;padding:1.25rem}
+.car-media img{max-width:100%;max-height:400px;object-fit:contain;border-radius:6px;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+.car-txt{padding:2.5rem 3rem;display:flex;flex-direction:column;justify-content:center;color:#fff}
+.car-kicker{font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin-bottom:.8rem}
+.car-title{font-family:'Playfair Display',serif;font-size:1.8rem;line-height:1.25;margin-bottom:1rem}
+.car-text{font-size:.98rem;line-height:1.7;color:rgba(255,255,255,.82);margin-bottom:1.4rem}
+.car-link{align-self:flex-start;background:var(--red);color:#fff;padding:.6rem 1.3rem;border-radius:6px;font-weight:600;font-size:.85rem}
+.car-btn{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:none;background:rgba(255,255,255,.9);color:#1A1A2E;font-size:1.3rem;cursor:pointer;z-index:2}
+.car-btn.prev{left:12px}.car-btn.next{right:12px}
+.car-dots{position:absolute;bottom:12px;left:0;right:0;display:flex;justify-content:center;gap:8px;z-index:2}
+.car-dots button{width:10px;height:10px;border-radius:50%;border:none;background:rgba(255,255,255,.35);cursor:pointer;padding:0}
+.car-dots button.on{background:#fff}
+/* ===== PILARES E EVOLUCAO ===== */
+.pilares{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:2rem}
+.pilar{background:var(--gray-lt);border-radius:12px;padding:1.75rem;border-top:4px solid var(--red)}
+.pilar:nth-child(2){border-top-color:var(--orange)}
+.pilar:nth-child(3){border-top-color:var(--green)}
+.pilar h3{font-family:'Playfair Display',serif;font-size:1.25rem;margin-bottom:.6rem;color:var(--dark)}
+.pilar p{font-size:.95rem;line-height:1.7;color:var(--gray-dk)}
+.evol{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin-top:2rem}
+.evol-card{background:var(--white);border:1px solid var(--gray-md);border-radius:12px;overflow:hidden}
+.evol-card img{width:100%;height:190px;object-fit:cover;object-position:top;background:var(--gray-lt);display:block}
+.evol-body{padding:1.4rem}
+.evol-tag{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin-bottom:.4rem}
+.evol-body h3{font-family:'Playfair Display',serif;font-size:1.15rem;margin-bottom:.5rem;color:var(--dark)}
+.evol-body p{font-size:.92rem;line-height:1.65;color:var(--gray-dk)}
+@media(max-width:900px){.car-slide{grid-template-columns:1fr}.car-media{padding:1rem}.car-media img{max-height:260px}.car-txt{padding:1.5rem 1.5rem 3rem}.pilares,.evol{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -222,7 +255,7 @@ footer{background:var(--dark);color:rgba(255,255,255,.6);padding:2.5rem 5%;font-
         <div class="hero-title"><span class="ses">SES</span>C<span class="ses">I</span>ÊNCIA</div>
       </div>
       <p class="hero-sub">
-        Aqui todo estudante tem um lugar. Como autor, como artista, como editor ou como leitor de uma ciência feita por quem ainda encara o mundo com curiosidade genuína.
+        Aqui todo estudante tem um lugar. Como autor, como artista, como editor ou como leitor de uma ciência feita por mentes eternamente curiosas.
       </p>
       <a href="#edicoes" class="hero-cta">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17v-7M9 14l3 3 3-3"/><rect x="3" y="3" width="18" height="18" rx="3"/></svg>
@@ -231,15 +264,15 @@ footer{background:var(--dark);color:rgba(255,255,255,.6);padding:2.5rem 5%;font-
     </div>
     <div class="hero-stats">
       <div class="stat-card">
-        <div class="stat-num">4</div>
-        <div class="stat-label">Edições publicadas<br>(2022–2025)</div>
+        <div class="stat-num">5</div>
+        <div class="stat-label">Edições publicadas<br>(2022–2026)</div>
       </div>
       <div class="stat-card accent">
-        <div class="stat-num">+80</div>
+        <div class="stat-num">+100</div>
         <div class="stat-label">Artigos de divulgação<br>científica publicados</div>
       </div>
       <div class="stat-card">
-        <div class="stat-num">8</div>
+        <div class="stat-num">10</div>
         <div class="stat-label">ODS da Agenda 2030<br>abordados nas edições</div>
       </div>
       <div class="stat-card">
@@ -247,6 +280,25 @@ footer{background:var(--dark);color:rgba(255,255,255,.6);padding:2.5rem 5%;font-
         <div class="stat-label">De alimentos arrecadados<br>por estudantes-autores</div>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- NOVIDADES -->
+<section class="novidades" aria-label="Novidades da revista">
+  <div class="car" id="car">
+    <div class="car-track" id="car-track">
+      <div class="car-slide"><div class="car-media"><img src="img/capa-5-edicao.jpg" alt="Capa da 5ª edição" loading="lazy"></div>
+        <div class="car-txt"><div class="car-kicker">Novidade · 5ª edição</div><h2 class="car-title">Da raiz ao clima chega em novembro de 2026</h2><p class="car-text">Dezesseis artigos sobre Ação contra a Mudança Global do Clima (ODS 13) e Vida Terrestre (ODS 15), escritos por estudantes do 9.º ano do Ensino Fundamental e do 3.º ano do Ensino Médio.</p><a class="car-link" href="#edicoes">Ver as edições</a></div></div>
+      <div class="car-slide"><div class="car-media"><img src="img/concurso-arte.jpg" alt="Artes que concorreram à capa da 5ª edição" loading="lazy"></div>
+        <div class="car-txt"><div class="car-kicker">Concurso de arte</div><h2 class="car-title">Seis artes, nenhum pódio</h2><p class="car-text">Todas as artes que concorreram à capa foram reverenciadas na revista. A escolhida, de Helena Leruel Pauferro, ilustra a capa da 5ª edição.</p><a class="car-link" href="#evolucao">Conhecer o concurso</a></div></div>
+      <div class="car-slide"><div class="car-media"><img src="img/tirinhas-1.jpg" alt="Página de tirinhas científicas da revista" loading="lazy"></div>
+        <div class="car-txt"><div class="car-kicker">Tirinhas científicas</div><h2 class="car-title">Ciência em quadrinhos feita pelos 6.º anos</h2><p class="car-text">Os estudantes dos 6.º anos explicam conceitos científicos com desenho, humor e criatividade, e suas tirinhas ocupam páginas próprias da revista.</p><a class="car-link" href="#evolucao">Saiba mais</a></div></div>
+      <div class="car-slide"><div class="car-media"><img src="img/onc.jpg" alt="Página de reverência às conquistas na ONC" loading="lazy"></div>
+        <div class="car-txt"><div class="car-kicker">Olimpíada Nacional de Ciências</div><h2 class="car-title">Reverência às conquistas na ONC</h2><p class="car-text">Cada edição dedica uma página aos estudantes que se destacaram na Olimpíada Nacional de Ciências, reconhecendo o esforço de quem leva a ciência da escola para além da sala de aula.</p><a class="car-link" href="#impacto">Ver os resultados</a></div></div>
+    </div>
+    <button class="car-btn prev" aria-label="Anterior" onclick="carGo(-1)">&#8249;</button>
+    <button class="car-btn next" aria-label="Próximo" onclick="carGo(1)">&#8250;</button>
+    <div class="car-dots" id="car-dots"></div>
   </div>
 </section>
 
@@ -270,10 +322,47 @@ footer{background:var(--dark);color:rgba(255,255,255,.6);padding:2.5rem 5%;font-
       </div>
       <div>
         <div class="sobre-destaque">
-          <blockquote>"Mais do que um produto, o projeto promoveu um processo formativo rico, articulando Ciências, Língua Portuguesa e Artes, estimulando competências de pesquisa, escrita, comunicação, criticidade e colaboração."</blockquote>
-          <cite>Pasqualetti et al., III Congresso Internacional de Educação SESI-SP, 2025</cite>
+          <div style="font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:.6rem">Artigo sobre o projeto</div>
+          <div style="font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;color:var(--dark);line-height:1.4;margin-bottom:.75rem">Revista científica SEScIência: o protagonismo do estudante como motor de um futuro melhor para a ciência e sociedade</div>
+          <cite style="display:block;margin-bottom:1.25rem">Pasqualetti et al., Anais do III Congresso Internacional de Educação SESI-SP, 2025</cite>
+          <a href="https://static.even3.com/anais/1463154.pdf" target="_blank" rel="noopener" class="btn-download primary" style="text-decoration:none">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3h7v7M10 14L21 3M21 14v7H3V3h7"/></svg>
+            Ler o artigo
+          </a>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- PILARES -->
+<section class="section" id="formacao">
+  <div class="section-inner">
+    <div class="section-label">Formação</div>
+    <h2 class="section-title">O que o projeto desenvolve nos estudantes</h2>
+    <p class="section-lead">Publicar algo que outras pessoas vão ler muda a forma de estudar. Em cada etapa, o estudante decide, justifica e responde pelo que escreve.</p>
+    <div class="pilares">
+      <div class="pilar"><h3>Senso crítico</h3><p>Para escrever divulgação científica, é preciso comparar fontes, conferir dados e separar evidência de opinião. Cada referência é verificada, e cada afirmação precisa de sustentação.</p></div>
+      <div class="pilar"><h3>Criatividade</h3><p>A ciência precisa ser contada de um jeito que dê vontade de ler. Isso envolve ilustrar, criar tirinhas, imaginar a capa e encontrar formas novas de explicar fenômenos complexos.</p></div>
+      <div class="pilar"><h3>Autonomia</h3><p>Os grupos escolhem o tema, planejam a pesquisa, vão a campo, redigem, revisam e apresentam. O professor orienta, mas quem conduz o processo é o estudante.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- EVOLUCAO -->
+<section class="section" id="evolucao">
+  <div class="section-inner">
+    <div class="section-label">Em evolução</div>
+    <h2 class="section-title">Uma revista que cresce a cada edição</h2>
+    <p class="section-lead">Além dos artigos, a SEScIência abre novos espaços de participação para toda a comunidade escolar.</p>
+    <div class="evol">
+      <div class="evol-card"><img src="img/tirinhas-1.jpg" alt="Tirinhas científicas" loading="lazy"><div class="evol-body"><div class="evol-tag">6.º anos</div><h3>Tirinhas científicas</h3><p>Os estudantes dos 6.º anos também fazem parte da revista, explicando conceitos científicos em quadrinhos.</p></div></div>
+      <div class="evol-card"><img src="img/concurso-arte.jpg" alt="Artes do concurso de capa" loading="lazy"><div class="evol-body"><div class="evol-tag">Toda a escola</div><h3>Concurso de arte para a capa</h3><p>A capa nasce de um concurso aberto aos estudantes. Todas as artes participantes são reverenciadas na revista, sem pódio, e a vencedora ilustra a capa com o crédito da autora.</p></div></div>
+      <div class="evol-card"><img src="img/onc.jpg" alt="Reverência às conquistas na ONC" loading="lazy" style="object-fit:contain;background:#FFF3D6"><div class="evol-body"><div class="evol-tag">Reconhecimento</div><h3>Conquistas na ONC</h3><p>Uma página de cada edição reconhece os estudantes que se destacaram na Olimpíada Nacional de Ciências naquele ano, ligando a revista à cultura científica da escola.</p></div></div>
     </div>
   </div>
 </section>
@@ -396,16 +485,16 @@ footer{background:var(--dark);color:rgba(255,255,255,.6);padding:2.5rem 5%;font-
       </div>
 
       <!-- VOLUME 5 -->
-      <div class="vol-card" style="opacity:.85">
-        <div class="vol-cover" style="background:#1A1A2E;border-bottom:3px dashed rgba(255,255,255,.2)">
-          <div class="vol-badge" style="background:rgba(255,255,255,.12);color:rgba(255,255,255,.8);border:1px solid rgba(255,255,255,.25)">Vol. 5</div>
+      <div class="vol-card">
+        <div class="vol-cover" style="background:#1A1A2E">
+          <div class="vol-badge">Vol. 5</div>
           <div class="vol-cover-inner">
             <div class="vol-cover-revista">revista</div>
             <div class="vol-cover-logo"><span style="color:#E8524A">SES</span>C<span style="color:#E8524A">I</span>ÊNCIA</div>
           </div>
         </div>
         <div class="vol-body">
-          <div class="vol-year">Em produção · 2026</div>
+          <div class="vol-year">Novembro de 2026</div>
           <div class="vol-title">Da raiz ao clima: vida na Terra e ação climática</div>
           <div class="vol-ods">
             <span class="ods-tag" style="background:#3F7E44">ODS 13</span>
@@ -413,7 +502,7 @@ footer{background:var(--dark);color:rgba(255,255,255,.6);padding:2.5rem 5%;font-
             <span class="ods-tag" style="background:#888">Tirinhas científicas</span>
           </div>
           <div class="vol-footer">
-            <div class="vol-articles" style="font-style:italic">Em elaboração</div>
+            <div class="vol-articles"><strong>16</strong> artigos</div>
             <span class="btn-download coming" style="opacity:.7;cursor:default">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
               Em breve
@@ -433,7 +522,7 @@ footer{background:var(--dark);color:rgba(255,255,255,.6);padding:2.5rem 5%;font-
     <h2 class="section-title" style="color:var(--white)">Impacto documentado</h2>
     <div class="impacto-grid">
       <div class="imp-card">
-        <div class="imp-num">+80</div>
+        <div class="imp-num">+100</div>
         <div class="imp-label">Artigos de divulgação científica produzidos por estudantes desde 2022</div>
       </div>
       <div class="imp-card">
@@ -466,8 +555,8 @@ footer{background:var(--dark);color:rgba(255,255,255,.6);padding:2.5rem 5%;font-
       <div class="ods-item" style="background:#FF3A21"><span class="ods-num">5</span> Igualdade de Gênero</div>
       <div class="ods-item" style="background:#26BDE2"><span class="ods-num">6</span> Água Potável e Saneamento</div>
       <div class="ods-item" style="background:#DD1367"><span class="ods-num">10</span> Redução das Desigualdades</div>
-      <div class="ods-item" style="background:#0A97D9"><span class="ods-num">14</span> Vida na Água</div>
       <div class="ods-item" style="background:#3F7E44"><span class="ods-num">13</span> Ação Climática</div>
+      <div class="ods-item" style="background:#0A97D9"><span class="ods-num">14</span> Vida na Água</div>
       <div class="ods-item" style="background:#56C02B;color:#1a1a1a"><span class="ods-num">15</span> Vida Terrestre</div>
     </div>
   </div>
@@ -647,17 +736,17 @@ footer{background:var(--dark);color:rgba(255,255,255,.6);padding:2.5rem 5%;font-
 <script>
 const volumes = {
   v1: {
-    title: 'Volume 1 — Edição 2022',
+    title: 'Volume 1: Edição 2022',
     desc:  'Primeira edição da SEScIência, com temas livres de Ciências da Natureza produzidos por alunos do 8.º e 9.º ano.',
     link:  'https://drive.google.com/uc?export=download&id=16Cr2kg2y3MnukOlsGMMxwD4kGNS1uHJB'
   },
   v2: {
-    title: 'Volume 2 — Edição 2023',
+    title: 'Volume 2: Edição 2023',
     desc:  'Segunda edição, temática: ODS 1 (Erradicação da pobreza), ODS 2 (Fome Zero) e ODS 3 (Saúde e Bem-estar).',
     link:  'https://drive.google.com/uc?export=download&id=1M8AF6I-91IyMuktOCenyISxCimlfnbb8'
   },
   v3: {
-    title: 'Volume 3 — Edição 2024',
+    title: 'Volume 3: Edição 2024',
     desc:  'Terceira edição, com 30 artigos sobre ODS 4 (Educação de qualidade), ODS 5 (Igualdade de gênero) e ODS 10 (Redução das desigualdades).',
     link:  'https://drive.google.com/uc?export=download&id=1HYja8hg4abqhygFmO0pmUBsNL5umeMhA'
   }
@@ -690,6 +779,18 @@ document.getElementById('modal').addEventListener('click', function(e) {
 document.addEventListener('keydown', function(e) {
   if (e.key === 'Escape') fecharModal();
 });
+
+(function(){
+  var tr=document.getElementById('car-track'),n=tr.children.length,i=0,dots=document.getElementById('car-dots'),t=null;
+  for(var k=0;k<n;k++){(function(k){var b=document.createElement('button');b.setAttribute('aria-label','Slide '+(k+1));b.onclick=function(){go(k)};dots.appendChild(b)})(k)}
+  function go(x){i=(x+n)%n;tr.style.transform='translateX(-'+(i*100)+'%)';[].forEach.call(dots.children,function(d,j){d.className=j===i?'on':''});restart()}
+  window.carGo=function(d){go(i+d)};
+  function restart(){clearInterval(t);if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;t=setInterval(function(){go(i+1)},7000)}
+  var c=document.getElementById('car');c.addEventListener('mouseenter',function(){clearInterval(t)});c.addEventListener('mouseleave',restart);
+  var sx=null;c.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+  c.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(i+(dx<0?1:-1));sx=null});
+  go(0);
+})();
 </script>
 </body>
 </html>
