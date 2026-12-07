@@ -299,7 +299,7 @@ footer{background:var(--dark);color:rgba(255,255,255,.6);padding:2.5rem 5%;font-
   <div class="car" id="car">
     <div class="car-track" id="car-track">
       <div class="car-slide"><div class="car-media"><img src="img/capa-5-edicao.jpg" alt="Capa da 5ª edição" loading="lazy"></div>
-        <div class="car-txt"><div class="car-kicker">Novidade · 5ª edição</div><h2 class="car-title">Da raiz ao clima chega em dezembro de 2026</h2><p class="car-text">Dezesseis artigos sobre Ação contra a Mudança Global do Clima (ODS 13) e Vida Terrestre (ODS 15), escritos por estudantes do 9.º ano do Ensino Fundamental e do 3.º ano do Ensino Médio.</p><a class="car-link" href="#edicoes">Ver as edições</a></div></div>
+        <div class="car-txt"><div class="car-kicker">Novidade · 5ª edição · dezembro de 2026</div><h2 class="car-title">Da raiz ao clima já está disponível</h2><p class="car-text">Dezesseis artigos sobre Ação contra a Mudança Global do Clima (ODS 13) e Vida Terrestre (ODS 15), escritos por estudantes do 9.º ano do Ensino Fundamental e do 3.º ano do Ensino Médio.</p><a class="car-link" href="#edicoes">Baixar a edição</a></div></div>
       <div class="car-slide"><div class="car-media"><img src="img/concurso-arte.jpg" alt="Artes que concorreram à capa da 5ª edição" loading="lazy"></div>
         <div class="car-txt"><div class="car-kicker">Concurso de arte</div><h2 class="car-title">Seis artes, todas com seu lugar na revista</h2><p class="car-text">Todas as artes que concorreram à capa foram reverenciadas na revista, cada uma com o nome de quem a criou. A escolhida, de Helena Leruel Pauferro, ilustra a capa da 5ª edição.</p><a class="car-link" href="#evolucao">Conhecer o concurso</a></div></div>
       <div class="car-slide"><div class="car-media"><img src="img/tirinhas-1.jpg" alt="Página de tirinhas científicas da revista" loading="lazy"></div>
@@ -514,10 +514,10 @@ footer{background:var(--dark);color:rgba(255,255,255,.6);padding:2.5rem 5%;font-
           </div>
           <div class="vol-footer">
             <div class="vol-articles"><strong>16</strong> artigos</div>
-            <span class="btn-download coming" style="opacity:.7;cursor:default">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-              Em breve
-            </span>
+            <button class="btn-download primary" onclick="abrirModal('v5')">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17v-7M9 14l3 3 3-3"/><path d="M5 21h14"/></svg>
+              Baixar PDF
+            </button>
           </div>
         </div>
       </div>
@@ -760,6 +760,11 @@ const volumes = {
     title: 'Volume 3: Edição 2024',
     desc:  'Terceira edição, com 30 artigos sobre ODS 4 (Educação de qualidade), ODS 5 (Igualdade de gênero) e ODS 10 (Redução das desigualdades).',
     link:  'https://drive.google.com/uc?export=download&id=1HYja8hg4abqhygFmO0pmUBsNL5umeMhA'
+  },
+  v5: {
+    title: 'Volume 5: Edição 2026',
+    desc:  'Quinta edição, com 16 artigos sobre ODS 13 (Ação contra a mudança global do clima) e ODS 15 (Vida terrestre), tirinhas científicas dos 6.º anos e o concurso de arte da capa.',
+    link:  'https://drive.google.com/uc?export=download&id=1DEWMnp17h_rYwdIO1xebFOufIz0nwRNZ'
   }
 };
 
